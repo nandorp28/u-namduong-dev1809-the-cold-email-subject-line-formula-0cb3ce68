@@ -8,7 +8,7 @@ import { dirname } from "node:path";
 // days. The example mirrors the formula word for word outside the slots.
 const slots = [
   { mark: "[Name]", filled: "Maya" },
-  { mark: "[dated trigger]", filled: "March Leeds opening" },
+  { mark: "[dated trigger]", filled: "March opening" },
   { mark: "[costly gap]", filled: "Saturdays unstaffed" },
   { mark: "[peer]", filled: "Bright Dental" },
   { mark: "[day count]", filled: "9" },
